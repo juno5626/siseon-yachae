@@ -1,0 +1,14 @@
+{
+  "name": "siseon-yachae",
+  "version": "0.1.0",
+  "description": "HVM — on-campus vegetable mini-mart ordering app (MVP)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

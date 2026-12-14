@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HVM — 캠퍼스 채소 마켓</title>
+<meta name="theme-color" content="#2f6b3a">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Leafy%20green/3D/leafy_green_3d.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <a href="#/" class="brand">
+      <span class="logo">H<b>VM</b></span>
+      <span class="status" id="storeStatus"></span>
+    </a>
+    <div class="top-actions">
+      <button class="lang-btn" id="langBtn" type="button"><span data-lang="ko">KO</span><span data-lang="en">EN</span></button>
+      <a href="#/cart" class="cart-btn" aria-label="장바구니">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14l-1.5 10.5a2 2 0 0 1-2 1.5h-7a2 2 0 0 1-2-1.5z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge" id="cartBadge" hidden>0</span>
+      </a>
+    </div>
+  </header>
+  <main id="view"></main>
+  <nav class="tabbar">
+    <a href="#/" data-tab="shop"><svg viewBox="0 0 24 24"><path d="M4 10l8-6 8 6v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span data-ko="장보기" data-en="Shop">장보기</span></a>
+    <a href="#/kits" data-tab="kits"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M4 11h16M12 7v13M8 7c0-2 2-4 4 0 2-4 4-2 4 0"/></svg><span data-ko="오늘의 키트" data-en="Today's Kit">오늘의 키트</span></a>
+    <a href="#/cart" data-tab="cart"><svg viewBox="0 0 24 24"><path d="M5 7h14l-1.5 10.5a2 2 0 0 1-2 1.5h-7a2 2 0 0 1-2-1.5z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><span data-ko="장바구니" data-en="Cart">장바구니</span></a>
+    <a href="#/orders" data-tab="orders"><svg viewBox="0 0 24 24"><path d="M7 3h10v18l-5-3-5 3z"/></svg><span data-ko="주문내역" data-en="Orders">주문내역</span></a>
+  </nav>
+</div>
+<div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+<section class="sheet" id="sheet" hidden aria-modal="true" role="dialog"></section>
+<div class="toast" id="toast" hidden></div>
+<script src="/catalog.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
